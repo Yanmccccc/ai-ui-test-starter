@@ -1,0 +1,16 @@
+.git
+.github
+node_modules
+**/node_modules
+.env
+.env.*
+**/*.local
+**/*.local.*
+ui_test/config/*
+!ui_test/config/*.example
+!ui_test/config/*.example.json
+ui_test/reports/*
+.dev-browser
+playwright/.auth
+**/*.log
+**/*.zip

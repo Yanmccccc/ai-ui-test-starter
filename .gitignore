@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.local
+*.local.*
+ui_test/config/*
+!ui_test/config/*.example
+!ui_test/config/*.example.json
+ui_test/reports/*
+!ui_test/reports/.gitkeep
+.dev-browser/
+playwright/.auth/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
